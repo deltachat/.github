@@ -2,37 +2,10 @@
 |----|---|---|---|---|
 
 
-## Decentralized private messenger with chat-shared tools and games
+Reliable instant messaging with multi-profile and multi-device support, [audited end-to-end encryption](https://delta.chat/en/2024-03-25-crypto-analysis-securejoin), safe against network and server attacks, interactive [web apps in chats](https://webxdc.org/) for gaming and collaboration
 
-<!-- TODO introduction paragraph -->
-💬 Reliable instant messaging with multi-profile and multi-device support
-
-⚡️ Sign up to [secure fast chatmail servers](https://github.com/deltachat/chatmail) or use [classic e-mail servers](https://providers.delta.chat/)
-
-🥳 Interactive [web apps in chats](https://webxdc.org/) for gaming and collaboration
-
-🔒 [Audited end-to-end encryption](https://delta.chat/en/2024-03-25-crypto-analysis-securejoin) safe against network and server attacks
-
-👉 [F](https://en.wikipedia.org/wiki/Free_software)[OSS](https://en.wikipedia.org/wiki/Open-source_software) software, built on [Internet Standards](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md), avoiding [xkcd927](https://xkcd.com/927/) :)
-
-## More
-
-- Visit our website: https://delta.chat
-- Read our [Frequently Asked Questions](https://delta.chat/en/help)
-- Ask a question or suggest a feature in our [Forum](https://support.delta.chat/) or on [other channels](https://delta.chat/en/contribute)
-- Follow us on [Fediverse](https://chaos.social/web/@delta) for announcements.
-- Translate Delta Chat into your language on [Transifex](https://app.transifex.com/delta-chat/)
-
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
-
-> [!NOTE] 
-> deltachat-core-rust has a new home: [chatmail/core](https://github.com/chatmail/core)
+- Visit our website: <https://delta.chat>
+- Read our [Frequently Asked Questions](https://delta.chat/en/help) and [contribution standards](https://delta.chat/en/contribute)
+- Follow us on [Fediverse](https://chaos.social/web/@delta) for announcements
+- The Ubuntu Touch port is placed on [Codeberg](https://codeberg.org/lk108/deltatouch)
+- Delta Chat apps all use the same [Chatmail Rust Core](https://github.com/chatmail/core)
